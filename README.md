@@ -1,16 +1,16 @@
-<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fb/512.gif" alt="Waving hand" width="32" height="32"> Hi, I’m Abid Hussain</h2>
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fb/512.gif" alt="Waving hand" width="32" height="32"> Hi, I’m Abid Hussain</h2>
 
-<p align="center"><b>Frontend-focused Full-Stack Developer</b><br>React, Next.js and AI integrations</p>
+<p><b>Frontend-focused Full-Stack Developer</b><br>React, Next.js and AI integrations</p>
 
-<p align="center">I build responsive web apps with Next.js and TypeScript, backed by Node.js and databases, and I add AI features where they help.</p>
+<p>I build responsive web apps with Next.js and TypeScript, backed by Node.js and databases, and I add AI features where they help.</p>
 
-<p align="center">Based in Karachi, Pakistan<br>Open to full-time roles, internships and freelance projects</p>
+<p>Based in Karachi, Pakistan<br>Open to full-time roles, internships and freelance projects</p>
 
 ---
 
-<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f449_1f3fb/512.gif" alt="Pointing hand" width="32" height="32"> Tech Skills</h2>
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f449_1f3fb/512.gif" alt="Pointing hand" width="32" height="32"> Tech Skills</h2>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=js&theme=light" width="38" height="38" alt="JavaScript">
   <img src="https://skillicons.dev/icons?i=ts&theme=light" width="38" height="38" alt="TypeScript">
   <img src="https://skillicons.dev/icons?i=react&theme=light" width="38" height="38" alt="React">
@@ -32,44 +32,44 @@
   <img src="https://skillicons.dev/icons?i=figma&theme=light" width="38" height="38" alt="Figma">
 </p>
 
-<p align="center">Also: Convex and Qdrant (vector search). Java studied in my diploma.</p>
+<p>Also: Convex and Qdrant (vector search). Java studied in my diploma.</p>
 
 ---
 
-<h2 align="center">Featured Projects</h2>
+<h2>Featured Projects</h2>
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 <b>Zivora Abaya</b><br>
 Mobile-first e-commerce PWA for a modest-fashion brand, with cart, checkout and admin panel<br>
 <a href="https://zivora-abaya.vercel.app/">Live</a> | <a href="https://github.com/AbidHussainOFFICIAL/zivora-abaya-nextjs-ecommerce">Overview</a>
 </td>
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 <b>Budget Pulse</b><br>
 Budget-vs-actual reporting with CSV import, live dashboards, overspend flags and user roles<br>
 <a href="https://stysh.vercel.app/">Live</a>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 <b>Legal Case Management</b><br>
 Client and lawyer portals with case tracking, documents, chat and an AI legal assistant<br>
 <a href="https://attorney-platform.vercel.app/">Live</a> | <a href="https://github.com/AbidHussainOFFICIAL/Legal-Platform-Redesign">Code</a>
 </td>
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 <b>Mugsy’s Mugs</b><br>
 Multi-page travel mug storefront with category filters, search, wishlist and sale pricing<br>
 <a href="https://mugs-website.vercel.app/">Live</a> | <a href="https://github.com/AbidHussainOFFICIAL/Mugs-website">Code</a>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 <b>Beats Headphones Store</b><br>
 Headphones store with a product page for each colour, shopping bag, support and shipping pages<br>
 <a href="https://do-beats.vercel.app/">Live</a> | <a href="https://github.com/AbidHussainOFFICIAL/Beats">Code</a>
 </td>
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 <b>Figma to Next.js</b><br>
 A Figma portfolio template turned into a working website with scroll animations<br>
 <a href="https://grafty-portfolio.vercel.app/">Live</a> | <a href="https://github.com/AbidHussainOFFICIAL/Grafty-portfolio">Code</a>
@@ -79,16 +79,16 @@ A Figma portfolio template turned into a working website with scroll animations<
 
 ---
 
-<h2 align="center">Connect</h2>
+<h2>Connect</h2>
 
-<p align="center">
+<p>
   <a href="https://www.linkedin.com/in/abidhussainsoftware"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:010abidhussain@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-<p align="center">
+<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbidHussainOFFICIAL/AbidHussainOFFICIAL/output/github-snake-dark.svg">
     <img src="https://raw.githubusercontent.com/AbidHussainOFFICIAL/AbidHussainOFFICIAL/output/github-snake.svg" alt="Snake eating my contribution graph" width="100%">
