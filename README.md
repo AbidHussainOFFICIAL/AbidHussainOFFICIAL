@@ -1,6 +1,8 @@
+<img src="assets/banner.png" alt="Abid Hussain, Full-Stack Developer" width="100%">
+
 <h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fb/512.gif" alt="Waving hand" width="32" height="32"> Hi, I’m Abid Hussain</h2>
 
-<p><b>Frontend-focused Full-Stack Developer</b><br>React, Next.js and AI integrations</p>
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=3B82F6&vCenter=true&width=520&height=40&lines=Frontend-focused+Full-Stack+Developer" alt="Frontend-focused Full-Stack Developer"></p>
 
 <p>I build responsive web apps with Next.js and TypeScript, backed by Node.js and databases, and I add AI features where they help.</p>
 
@@ -33,6 +35,13 @@
 </p>
 
 <p>Also: Convex and Qdrant (vector search). Java studied in my diploma.</p>
+
+---
+
+<h2>Currently</h2>
+
+<p><b>Building:</b> Voice, an Urdu/English AI voice agent platform<br>
+<b>Also working on:</b> a film website</p>
 
 ---
 
@@ -78,6 +87,13 @@ A Figma portfolio template turned into a working website with scroll animations<
 </table>
 
 ---
+
+<!-- WakaTime: paste your chart line below, then remove these arrows
+<h2>Coding time</h2>
+<img src="PASTE_WAKATIME_SVG_LINK" alt="Weekly coding time by language" width="100%">
+
+---
+-->
 
 <h2>Connect</h2>
 
