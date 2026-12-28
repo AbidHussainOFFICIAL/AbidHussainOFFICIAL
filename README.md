@@ -2,7 +2,7 @@
 
 <h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fb/512.gif" alt="Waving hand" width="32" height="32"> Hi, I’m Abid Hussain</h2>
 
-<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=3B82F6&vCenter=true&width=520&height=40&lines=Frontend-focused+Full-Stack+Developer" alt="Frontend-focused Full-Stack Developer"></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=FFFFFF&vCenter=true&width=520&height=40&lines=Frontend-focused+Full-Stack+Developer"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=000000&vCenter=true&width=520&height=40&lines=Frontend-focused+Full-Stack+Developer" alt="Frontend-focused Full-Stack Developer"></picture></p>
 
 <p>I build responsive web apps with Next.js and TypeScript, backed by Node.js and databases, and I add AI features where they help.</p>
 
@@ -40,8 +40,7 @@
 
 <h2>Currently</h2>
 
-<p><b>Building:</b> Voice, an Urdu/English AI voice agent platform<br>
-<b>Also working on:</b> a film website</p>
+<p><b>Building:</b> Voice, an Urdu/English AI voice agent platform</p>
 
 ---
 
@@ -98,8 +97,8 @@ A Figma portfolio template turned into a working website with scroll animations<
 <h2>Connect</h2>
 
 <p>
-  <a href="https://www.linkedin.com/in/abidhussainsoftware"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:010abidhussain@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/abidhussainsoftware"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:010abidhussain@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
